@@ -16,6 +16,7 @@ Top Ranked Local SEO Tools
 * [Local SEO Checklist](https://localseochecklist.org/ "Local SEO Checklist") - Free Checklist To Boost Local SEO
 * [Placeable](http://www.ignitetech.com/solutions/marketing-and-sales/placeable/ "Placeable") - Automate Updating Your Location Data
 * [The Hoth](https://www.thehoth.com/online-review-tool/ "The Hoth") - Online Business Review Checker Tool
+* [RankHound](https://rankhound.ai/ "RankHound") - SEO automation software built on Google Search Console data for weekly keyword discovery, rank tracking, and approval-gated publishing
 
 
 

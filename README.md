@@ -16,8 +16,7 @@ Top Ranked Local SEO Tools
 * [Local SEO Checklist](https://localseochecklist.org/ "Local SEO Checklist") - Free Checklist To Boost Local SEO
 * [Placeable](http://www.ignitetech.com/solutions/marketing-and-sales/placeable/ "Placeable") - Automate Updating Your Location Data
 * [The Hoth](https://www.thehoth.com/online-review-tool/ "The Hoth") - Online Business Review Checker Tool
-
-
+* [WareRushAI](https://warerushai.com "WareRushAI") - 18-language European e-commerce ERP & unified customer support inbox with AI reply suggestions and localized storefront catalog management
 
 Local SEO Articles & Advice
 ------
